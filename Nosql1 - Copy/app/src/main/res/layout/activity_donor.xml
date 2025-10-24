@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".DonorActivity">
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/titleTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="20dp"
+        android:fontFamily="@font/work_sans_medium"
+        android:gravity="center"
+        android:text="Find Nearby Donors"
+        android:textColor="#2FA740"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <!-- Input for Kilometer Radius -->
+    <EditText
+        android:id="@+id/kmRadiusInput"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginEnd="20dp"
+        android:fontFamily="@font/work_sans_medium"
+        android:hint="Enter radius in kilometers"
+        android:inputType="numberDecimal"
+        android:minHeight="48dp"
+        android:padding="10dp" />
+
+    <!-- Button to Find Donors -->
+    <Button
+        android:id="@+id/findDonorsBtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/roundbtn"
+        android:fontFamily="@font/work_sans_medium"
+        android:padding="12dp"
+        android:text="Find Donors"
+        android:textColor="#FDFDFD"
+        android:textSize="16sp" />
+
+    <ProgressBar
+        android:id="@+id/loadingProgressBar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:padding="10sp"
+        android:visibility="gone" />
+
+    <!-- RecyclerView for Donor List -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/donorRecyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_gravity="center"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginEnd="16dp" />
+
+</LinearLayout>

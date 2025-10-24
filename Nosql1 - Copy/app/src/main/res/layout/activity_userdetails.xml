@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".UserdetailsActivity">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginBottom="5sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/textView2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="30sp"
+                android:fontFamily="@font/work_sans_medium"
+                android:gravity="center"
+                android:text="User Details"
+                android:textColor="#2FA840"
+                android:textSize="20sp" />
+
+            <TextView
+                android:id="@+id/text1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="10sp"
+                android:layout_marginTop="5sp"
+                android:layout_marginBottom="5sp"
+                android:fontFamily="@font/work_sans_medium"
+                android:text="Name"
+                android:textColor="#2FA840"
+                android:textSize="16sp" />
+
+            <EditText
+                android:id="@+id/username1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="10sp"
+                android:background="@drawable/rectanglebox"
+                android:fontFamily="@font/work_sans_medium"
+                android:gravity="center_vertical"
+                android:hint="Enter Name"
+                android:padding="15sp"
+                android:textColorHint="#908C8C"
+                android:textSize="16sp" />
+
+            <TextView
+
+                android:id="@+id/text3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="10sp"
+                android:layout_marginTop="5sp"
+                android:layout_marginBottom="5sp"
+                android:fontFamily="@font/work_sans_medium"
+                android:text="Mobile Number"
+                android:textColor="#2FA840"
+                android:textSize="16sp" />
+
+            <EditText
+                android:id="@+id/mobno1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="10sp"
+                android:background="@drawable/rectanglebox"
+                android:ems="10"
+                android:fontFamily="@font/work_sans_medium"
+                android:hint="Enter Mobile Number"
+                android:inputType="phone"
+                android:padding="15sp"
+                android:textColorHint="#908C8C"
+                android:textSize="16sp" />
+
+
+            <TextView
+
+                android:id="@+id/textView11"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="10sp"
+                android:layout_marginTop="5sp"
+                android:layout_marginBottom="5sp"
+                android:fontFamily="@font/work_sans_medium"
+                android:text="Address"
+                android:textColor="#2FA840"
+                android:textSize="16sp" />
+
+            <EditText
+                android:id="@+id/useraddress1"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_margin="10sp"
+                android:background="@drawable/rectanglebox"
+                android:ems="10"
+                android:fontFamily="@font/work_sans_medium"
+                android:hint="Enter Address"
+                android:padding="15sp"
+                android:textColorHint="#908C8C"
+                android:textSize="16sp" />
+
+
+            <TextView
+                android:id="@+id/textView12"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="10sp"
+                android:layout_marginTop="5sp"
+                android:layout_marginBottom="5sp"
+                android:fontFamily="@font/work_sans_medium"
+                android:text="Pincode"
+                android:textColor="#2FA840"
+                android:textSize="16sp" />
+
+            <EditText
+                android:id="@+id/userpincode1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="10sp"
+                android:background="@drawable/rectanglebox"
+                android:ems="10"
+                android:fontFamily="@font/work_sans_medium"
+                android:hint="Enter Pincode"
+                android:inputType="number"
+                android:padding="15sp"
+                android:textColorHint="#908C8C"
+                android:textSize="16sp" />
+
+            <Button
+                android:id="@+id/donebutton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="32sp"
+                android:background="@drawable/roundbtn"
+                android:fontFamily="@font/work_sans_medium"
+                android:padding="15sp"
+                android:text="Done"
+                android:textColor="#FFFF"
+                android:textSize="16sp" />
+        </LinearLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

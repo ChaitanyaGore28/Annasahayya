@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "134421788707",
+    "firebase_url": "https://annasahayya-4cb84-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "annasahayya-4cb84",
+    "storage_bucket": "annasahayya-4cb84.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:134421788707:android:152a496dbc22f952bc9996",
+        "android_client_info": {
+          "package_name": "com.example.nosql1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBvpOKxjaVOyyV1jyHw7elSHmzsW8WST6g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

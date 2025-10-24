@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Nosql1</string>
+    <string name="client_id">209721936889-a3khk9kc9qt7adnk6iqke6eo4tag7sps.apps.googleusercontent.com</string>
+    <string name="enter_your_userid">Enter Your Userid</string>
+    <string name="enter_your_password">Enter Your Password</string>
+    <string name="login_in">Login In</string>
+    <!-- Food item spinner-->
+    <string-array name="food_items_array">
+        <item>Rice</item>
+        <item>Bread</item>
+        <item>Milk</item>
+        <item>Fruits</item>
+        <item>Other</item> <!-- For custom food item entry -->
+    </string-array>
+    <!-- Food unit spinner-->
+    <string-array name="units_array">
+        <item>Grams</item>
+        <item>Liters</item>
+        <item>Dozen</item>
+        <item>Net Count</item>
+    </string-array>
+</resources>

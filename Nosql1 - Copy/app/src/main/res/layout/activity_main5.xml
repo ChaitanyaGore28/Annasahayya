@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:visibility="visible"
+    tools:context=".MainActivity5">
+
+    <LinearLayout
+        android:id="@+id/l1"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_margin="10sp"
+        android:orientation="vertical"
+        android:padding="16sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@+id/textView3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:fontFamily="@font/work_sans_medium"
+
+            android:gravity="center"
+            android:padding="10sp"
+            android:text="User Profile"
+            android:textColor="#2FA840"
+            android:textSize="24sp" />
+
+        <EditText
+            android:id="@+id/userName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="10sp"
+            android:background="@drawable/rectanglebox"
+            android:fontFamily="@font/work_sans_medium"
+            android:hint="Name"
+            android:inputType="textPersonName"
+            android:minHeight="48sp"
+            android:padding="10sp"
+            android:textSize="18sp" />
+
+        <EditText
+            android:id="@+id/userPhone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="10sp"
+            android:background="@drawable/rectanglebox"
+            android:fontFamily="@font/work_sans_medium"
+            android:hint="Phone Number"
+            android:inputType="phone"
+            android:minHeight="48sp"
+            android:padding="10sp"
+            android:textSize="18sp" />
+
+        <EditText
+            android:id="@+id/userAddress"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="10sp"
+            android:background="@drawable/rectanglebox"
+            android:fontFamily="@font/work_sans_medium"
+            android:hint="Address"
+            android:inputType="textPostalAddress"
+            android:minHeight="48sp"
+            android:padding="10sp"
+            android:textSize="18sp" />
+
+        <EditText
+            android:id="@+id/userPincode"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="10sp"
+            android:background="@drawable/rectanglebox"
+            android:fontFamily="@font/work_sans_medium"
+            android:hint="Pincode"
+            android:inputType="number"
+            android:minHeight="48sp"
+            android:padding="10sp"
+            android:textSize="18sp" />
+
+        <Button
+            android:id="@+id/updateButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_margin="10sp"
+            android:background="@drawable/roundbtn"
+            android:fontFamily="@font/work_sans_medium"
+            android:padding="10sp"
+            android:text="Update Profile"
+            android:textColor="#FFFFFF" />
+    </LinearLayout>
+
+
+    <Button
+        android:id="@+id/logout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/roundbtn"
+        android:fontFamily="@font/work_sans_medium"
+        android:gravity="center"
+        android:padding="10sp"
+        android:text="Logout"
+        android:textColor="#FFFF"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

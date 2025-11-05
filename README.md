@@ -17,4 +17,37 @@ Built with **Java**, **Firebase**, and **Google Maps API**, this app ensures sea
 ---
 
 ## 🧱 Project Structure
+```
+Annasahayya/
+├── app/ → Main Android source files (activities, fragments, adapters)
+├── res/ → UI layouts, icons, drawables, and strings
+└── firebase/ → Real-time database configuration and authentication setup
+```
+---
 
+## ⚙️ Features
+
+✅ **Food Donation System** – Users can donate leftover food via a simple form  
+✅ **Nearby Donations** – Integrated Google Maps to display donors and receivers in real-time  
+✅ **Firebase Realtime Database** – Stores and retrieves donation data dynamically  
+✅ **User-Friendly Interface** – Simple, minimal, and mobile-optimized UI for smooth experience  
+✅ **Authentication** – Secure user registration and login via Firebase Auth  
+
+---
+
+## 📚 Future Enhancements
+
+- Add donation tracking history for users
+
+- Implement NGO-specific dashboards
+
+- Add AI-based food quality analysis suggestion
+
+- Enable OTP verification and notifications
+
+## 👨‍💻 Author
+
+**Chaitanya Gore**  
+🎓 B.Tech in Computer Science and Information Technology  
+📧 [chaitanyagore7043@gmail.com](mailto:chaitanyagore7043@gmail.com)  
+🔗 [LinkedIn Profile](https://linkedin.com/in/chaitanya-gore-86b336250) | [GitHub Profile](https://github.com/ChaitanyaGore28)
